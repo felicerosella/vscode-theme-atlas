@@ -1,3 +1,4 @@
 build/**
 .gitignore
 *.vsix
+images/anteprima.png

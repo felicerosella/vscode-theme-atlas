@@ -3,6 +3,8 @@
 Tema scuro per VS Code: sfondo inchiostro blu, un solo accento ambra
 (cursore, tab attiva, riga corrente, badge), sintassi a colori morbidi.
 
+![Atlas Notte](https://raw.githubusercontent.com/felicerosella/vscode-theme-atlas/main/images/anteprima.png)
+
 | Ruolo | Colore |
 |---|---|
 | Sfondo editor | `#0F1220` |

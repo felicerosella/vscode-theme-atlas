@@ -2,18 +2,43 @@
   "name": "atlas-notte",
   "displayName": "Atlas Notte",
   "description": "Tema scuro per VS Code: inchiostro blu, accento ambra, pensato per sessioni lunghe.",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "publisher": "felicerosella",
   "author": "Felice Rosella",
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/felicerosella/vscode-theme-atlas" },
-  "engines": { "vscode": "^1.80.0" },
-  "categories": ["Themes"],
-  "keywords": ["theme", "dark", "amber", "blue", "atlas"],
-  "galleryBanner": { "color": "#0B0E1A", "theme": "dark" },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/felicerosella/vscode-theme-atlas"
+  },
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "keywords": [
+    "theme",
+    "dark",
+    "amber",
+    "blue",
+    "atlas"
+  ],
+  "galleryBanner": {
+    "color": "#0B0E1A",
+    "theme": "dark"
+  },
   "contributes": {
     "themes": [
-      { "label": "Atlas Notte", "uiTheme": "vs-dark", "path": "./themes/atlas-notte.json" }
+      {
+        "label": "Atlas Notte",
+        "uiTheme": "vs-dark",
+        "path": "./themes/atlas-notte.json"
+      }
     ]
+  },
+  "icon": "images/icon.png",
+  "homepage": "https://github.com/felicerosella/vscode-theme-atlas#readme",
+  "bugs": {
+    "url": "https://github.com/felicerosella/vscode-theme-atlas/issues"
   }
 }

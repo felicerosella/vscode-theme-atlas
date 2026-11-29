@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box}html,body{margin:0;width:1200px;height:740px;background:#0B0E1A;font:13px -apple-system,"Helvetica Neue",sans-serif;color:#A3AACB;overflow:hidden}
+.win{display:grid;grid-template:34px 1fr 24px/48px 230px 1fr;height:740px}
+.title{grid-column:1/4;background:#0B0E1A;display:flex;align-items:center;justify-content:center;color:#7E87AD;position:relative}
+.dots{position:absolute;left:14px;display:flex;gap:8px}.dots i{width:12px;height:12px;border-radius:50%;background:#1C2140;display:block}
+.cmd{background:#161A2E;border:1px solid #1C2140;border-radius:6px;padding:3px 90px;font-size:12px}
+.act{background:#0B0E1A;display:flex;flex-direction:column;align-items:center;gap:22px;padding-top:12px}
+.act b{width:22px;height:22px;border-radius:5px;border:2px solid #4A5178;display:block}.act b.on{border-color:#D6DAE8;box-shadow:-13px 0 0 -11px #F5A524}
+.side{background:#0B0E1A;padding:8px 0}.side h4{margin:4px 14px 10px;font-size:11px;letter-spacing:.08em;color:#D6DAE8;font-weight:600}
+.row{display:flex;align-items:center;gap:6px;height:22px;padding-left:calc(14px + var(--l,0)*16px);white-space:nowrap}
+.row.sel{background:#161A2E;color:#fff}.row.sel .f{color:#F5A524}
+.fold{width:16px;height:12px;border-radius:2px;background:#F5A524;opacity:.9;position:relative}.fold:before{content:"";position:absolute;top:-3px;left:0;width:7px;height:4px;background:#F5A524;border-radius:2px 2px 0 0}
+.root .fold,.root .fold:before{background:#7AA2F7}
+.f{font:600 9px monospace;width:16px;text-align:center}
+.main{display:flex;flex-direction:column;background:#0F1220;min-width:0}
+.tabs{display:flex;background:#0B0E1A;height:36px}.tab{padding:0 16px;display:flex;align-items:center;gap:6px;color:#4A5178;border-right:1px solid #0B0E1A}
+.tab.on{background:#0F1220;color:#D6DAE8;box-shadow:inset 0 2px 0 #F5A524}
+.crumb{padding:4px 16px;color:#4A5178;font-size:12px}
+pre{margin:0;padding:6px 0;font:14px/1.6 "JetBrains Mono",Menlo,monospace;color:#D6DAE8;flex:1}
+.l{display:block;white-space:pre}.l.cur{background:#161A2E}.n{display:inline-block;width:52px;text-align:right;padding-right:22px;color:#4A5178}.cur .n{color:#F5A524}
+.c{color:#5C6488;font-style:italic}.k{color:#FF8A65}.s{color:#A6E3A1}.fn{color:#7AA2F7}.t{color:#73DACA}.nu{color:#F5A524}.p{color:#E8C9A0;font-style:italic}.o{color:#89DDFF}.pr{color:#9AB8FF}.sf{color:#FF8A65;font-style:italic}.pu{color:#7E87AD}
+.cursor{display:inline-block;width:8px;height:18px;background:#F5A524;vertical-align:-3px}
+.term{height:150px;background:#0B0E1A;border-top:1px solid #1C2140;padding:6px 16px;font:13px/1.55 "JetBrains Mono",Menlo,monospace}
+.term .h{font:11px -apple-system;letter-spacing:.06em;color:#D6DAE8;margin-bottom:6px}.term .h span{color:#4A5178;margin-left:18px}.term .h u{text-decoration:none;border-bottom:1px solid #F5A524;padding-bottom:3px}
+.status{grid-column:1/4;background:#0B0E1A;display:flex;align-items:center;gap:16px;font-size:12px;color:#7E87AD}.status .r{background:#F5A524;color:#0B0E1A;padding:0 10px;height:24px;display:flex;align-items:center;font-weight:600}
+</style></head><body><div class="win">
+<div class="title"><div class="dots"><i></i><i></i><i></i></div><span class="cmd">atlas-notte</span></div>
+<div class="act"><b class="on"></b><b></b><b></b><b></b></div>
+<div class="side"><h4>EXPLORER</h4>
+<div class="row root"><span class="fold"></span>ATLAS-NOTTE</div>
+<div class="row" style="--l:1"><span class="fold"></span>build</div>
+<div class="row" style="--l:2"><span class="f" style="color:#7AA2F7">py</span>genera.py</div>
+<div class="row" style="--l:1"><span class="fold"></span>src</div>
+<div class="row" style="--l:2"><span class="fold"></span>colori</div>
+<div class="row sel" style="--l:3"><span class="f">py</span>palette.py</div>
+<div class="row" style="--l:3"><span class="f" style="color:#89DDFF">ts</span>tokens.ts</div>
+<div class="row" style="--l:1"><span class="fold"></span>themes</div>
+<div class="row" style="--l:2"><span class="f" style="color:#F5A524">{}</span>atlas-notte.json</div>
+<div class="row" style="--l:1"><span class="f" style="color:#7AA2F7">M↓</span>README.md</div>
+<div class="row" style="--l:1"><span class="f" style="color:#F7768E">{}</span>package.json</div>
+</div>
+<div class="main">
+<div class="tabs"><div class="tab on">palette.py</div><div class="tab">tokens.ts</div><div class="tab">README.md</div></div>
+<div class="crumb">src › colori › palette.py › Palette › contrasto</div>
+<pre><div class="l"><span class="n">1</span><span class="c"># Atlas Notte — un solo accento, tutto il resto in sottofondo</span></div><div class="l"><span class="n">2</span><span class="k">from</span> dataclasses <span class="k">import</span> <span class="fn">dataclass</span></div><div class="l"><span class="n">3</span></div><div class="l"><span class="n">4</span><span class="fn">@dataclass</span><span class="pu">(</span>frozen<span class="o">=</span><span class="nu">True</span><span class="pu">)</span></div><div class="l"><span class="n">5</span><span class="k">class</span> <span class="t">Palette</span><span class="pu">:</span></div><div class="l"><span class="n">6</span>    <span class="pr">sfondo</span><span class="pu">:</span> <span class="t">str</span> <span class="o">=</span> <span class="s">"#0F1220"</span></div><div class="l"><span class="n">7</span>    <span class="pr">accento</span><span class="pu">:</span> <span class="t">str</span> <span class="o">=</span> <span class="s">"#F5A524"</span></div><div class="l"><span class="n">8</span>    <span class="pr">opacita</span><span class="pu">:</span> <span class="t">float</span> <span class="o">=</span> <span class="nu">0.9</span></div><div class="l"><span class="n">9</span></div><div class="l cur"><span class="n">10</span>    <span class="k">def</span> <span class="fn">contrasto</span><span class="pu">(</span><span class="sf">self</span><span class="pu">,</span> <span class="p">testo</span><span class="pu">:</span> <span class="t">str</span><span class="pu">)</span> <span class="o">-></span> <span class="t">float</span><span class="pu">:</span><span class="cursor"></span></div><div class="l"><span class="n">11</span>        <span class="pr">l1</span><span class="pu">,</span> <span class="pr">l2</span> <span class="o">=</span> <span class="fn">luminanza</span><span class="pu">(</span><span class="p">testo</span><span class="pu">),</span> <span class="fn">luminanza</span><span class="pu">(</span><span class="sf">self</span><span class="pu">.</span><span class="pr">sfondo</span><span class="pu">)</span></div><div class="l"><span class="n">12</span>        <span class="k">return</span> <span class="pu">(</span><span class="fn">max</span><span class="pu">(</span>l1<span class="pu">,</span> l2<span class="pu">)</span> <span class="o">+</span> <span class="nu">0.05</span><span class="pu">)</span> <span class="o">/</span> <span class="pu">(</span><span class="fn">min</span><span class="pu">(</span>l1<span class="pu">,</span> l2<span class="pu">)</span> <span class="o">+</span> <span class="nu">0.05</span><span class="pu">)</span></div><div class="l"><span class="n">13</span></div><div class="l"><span class="n">14</span><span class="k">if</span> __name__ <span class="o">==</span> <span class="s">"__main__"</span><span class="pu">:</span></div><div class="l"><span class="n">15</span>    <span class="fn">print</span><span class="pu">(</span><span class="s">f"contrasto: </span><span class="pu">{</span><span class="t">Palette</span><span class="pu">().</span><span class="fn">contrasto</span><span class="pu">(</span><span class="s">"#D6DAE8"</span><span class="pu">)</span><span class="s">:.1f</span><span class="pu">}</span><span class="s">:1"</span><span class="pu">)</span></div></pre>
+<div class="term"><div class="h"><u>TERMINALE</u><span>PROBLEMI</span><span>OUTPUT</span></div>
+<div><span style="color:#73DACA">~/atlas-notte</span> <span style="color:#C6A0F6">main</span> <span style="color:#F5A524">❯</span> python3 src/colori/palette.py</div>
+<div>contrasto: <span style="color:#A6E3A1">12.4:1</span></div>
+<div><span style="color:#73DACA">~/atlas-notte</span> <span style="color:#C6A0F6">main</span> <span style="color:#F5A524">❯</span> <span class="cursor" style="width:7px;height:15px"></span></div></div>
+</div>
+<div class="status"><span class="r">⎇ main</span><span>Ln 10, Col 52</span><span>Python 3.15</span><span style="margin-left:auto;margin-right:14px;color:#F5A524">Atlas Notte</span></div>
+</div></body></html>
