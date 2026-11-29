@@ -1,9 +1,29 @@
-# Atlas Notte
+<p align="center">
+  <img src="https://raw.githubusercontent.com/felicerosella/vscode-theme-atlas/main/images/icon.png" width="128" alt="Atlas Notte">
+</p>
 
-Tema scuro per VS Code: sfondo inchiostro blu, un solo accento ambra
-(cursore, tab attiva, riga corrente, badge), sintassi a colori morbidi.
+<h1 align="center">Atlas Notte</h1>
+
+<p align="center">
+  <a href="https://marketplace.visualstudio.com/items?itemName=felicerosella.atlas-notte"><img src="https://img.shields.io/visual-studio-marketplace/v/felicerosella.atlas-notte?color=F5A524&labelColor=0B0E1A&label=Marketplace" alt="Versione"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=felicerosella.atlas-notte"><img src="https://img.shields.io/visual-studio-marketplace/i/felicerosella.atlas-notte?color=7AA2F7&labelColor=0B0E1A&label=Installazioni" alt="Installazioni"></a>
+</p>
+
+<p align="center">Tema scuro per VS Code: sfondo inchiostro blu, un solo accento ambra
+(cursore, tab attiva, riga corrente, badge), sintassi a colori morbidi.</p>
 
 ![Atlas Notte](https://raw.githubusercontent.com/felicerosella/vscode-theme-atlas/main/images/anteprima.png)
+
+## Installazione
+Da VS Code: `Cmd+Shift+X`, cerca **Atlas Notte** → Install. Oppure `Cmd+P` e incolla:
+
+```
+ext install felicerosella.atlas-notte
+```
+
+Poi `Cmd+K Cmd+T` → **Atlas Notte**.
+
+## Palette
 
 | Ruolo | Colore |
 |---|---|
