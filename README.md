@@ -29,4 +29,4 @@ Font consigliato: JetBrains Mono con le legature.
 
 ## Sviluppo
 I colori stanno in `build/genera.py` (una variabile per ruolo).
-`build/pacchetto.sh` rigenera `themes/atlas-notte.json` e crea il `.vsix`.
+Pacchetto: `python3 build/genera.py && npx @vscode/vsce package`, poi upload su marketplace.visualstudio.com/manage.
